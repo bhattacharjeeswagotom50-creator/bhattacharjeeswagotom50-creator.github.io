@@ -242,6 +242,74 @@
 
     .pub-list li a:hover { text-decoration: underline; }
 
+    /* ── PHOTO BLOGS ── */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .blog-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .blog-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    .blog-card .photo-slot {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+
+    /* When you add a real photo, replace .photo-slot with an <img> tag:
+       <img src="your-photo.jpg" alt="description" />
+       The img will inherit the aspect-ratio from the parent naturally. */
+
+    .blog-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+
+    .blog-card .blog-body {
+      padding: 1.25rem;
+    }
+
+    .blog-card .blog-date {
+      font-size: 0.75rem;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .blog-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .blog-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
     /* ── CONTACT ── */
     #contact p {
       color: var(--muted);
@@ -301,6 +369,7 @@
       <li><a href="#research">Research</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#publications">Projects</a></li>
+      <li><a href="#photoblogs">Photo Blogs</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -456,6 +525,47 @@
       </li>
 
     </ul>
+  </section>
+
+  <!-- PHOTO BLOGS -->
+  <section id="photoblogs">
+    <p class="section-label">Photo Blogs</p>
+    <h2>Field Notes &amp; Stories</h2>
+    <div class="blog-grid">
+
+      <!-- BLOG POST 1 — replace .photo-slot div with <img src="..."> when you have a photo -->
+      <div class="blog-card">
+        <div class="photo-slot">[ Add Photo ]</div>
+        <div class="blog-body">
+          <p class="blog-date">Month Year</p>
+          <h3>[Blog Post Title]</h3>
+          <p>A short description of what this post is about — a field trip, an observation, a moment worth sharing.</p>
+        </div>
+      </div>
+
+      <!-- BLOG POST 2 -->
+      <div class="blog-card">
+        <div class="photo-slot">[ Add Photo ]</div>
+        <div class="blog-body">
+          <p class="blog-date">Month Year</p>
+          <h3>[Blog Post Title]</h3>
+          <p>A short description of what this post is about — a field trip, an observation, a moment worth sharing.</p>
+        </div>
+      </div>
+
+      <!-- BLOG POST 3 -->
+      <div class="blog-card">
+        <div class="photo-slot">[ Add Photo ]</div>
+        <div class="blog-body">
+          <p class="blog-date">Month Year</p>
+          <h3>[Blog Post Title]</h3>
+          <p>A short description of what this post is about — a field trip, an observation, a moment worth sharing.</p>
+        </div>
+      </div>
+
+      <!-- To add more posts, copy one entire <div class="blog-card">...</div> block above and paste it here -->
+
+    </div>
   </section>
 
   <!-- CONTACT -->
